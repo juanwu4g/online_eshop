@@ -1,0 +1,3 @@
+com\eshop\shared\security\JwtUtil.class
+com\eshop\shared\security\JwtAuthFilter.class
+com\eshop\shared\security\SecurityConfigHelper.class
